@@ -1,3 +1,9 @@
+**A [Nilavu Labs][nilavu-labs] project.** See our apps and services at [nilavulabs.com][nilavu-labs].
+
+[![See our apps and services at Nilavu Labs](docs/images/nilavu-labs.svg)][nilavu-labs]
+
+[nilavu-labs]: https://www.nilavulabs.com/
+
 ReactWaveform is a React component that provides an interactive waveform visualization for audio files using the WaveSurfer.js library. This component supports custom controls, progress rendering, and regions for marking specific parts of the waveform.
 
 ## Installation
